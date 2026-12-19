@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="kalkulatori_matematikor/kalkulatori_matematikor.vcxproj" />
+</Solution>
