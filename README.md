@@ -10,7 +10,7 @@ Program konsolle në C++ për operacione me matrica: fut ose ngarko matrica, mbl
 | Dina | `src/operations.cpp` | Mbledhja, zbritja, shumëzimi |
 | Anika | `src/determinant.cpp` | Transpozimi dhe determinanti |
 | Jona | `src/fileio.cpp`, `src/main.cpp` | Ngarkimi nga skedari, menyja dhe hyrja nga tastiera |
-| Kushdo | `README.md`, `docs/` | Dokumentimi |
+| Te gjitha | `README.md`, `docs/` | Dokumentimi |
 
 ## Funksionalitetet
 
