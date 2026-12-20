@@ -54,5 +54,3 @@ Ky shembull përfaqëson matricën 2×3.
 
 Kërkohet një kompilator C++ që mbështet C++17 (g++, clang++ ose MinGW).
 
-**Linux / macOS:**
-```bash
