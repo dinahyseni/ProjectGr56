@@ -1,42 +1,46 @@
 # Projekti i Matricave në C++
 
-Ky projekt është një program në C++ për punime me matrica. Përdoruesi mund të futë matricat nga tastiera ose t'i ngarkojë nga skedarë tekst, dhe pastaj të kryejë operacione mbi to përmes një menuje.
-
-## Funksionalitetet
-
-- Futja e matricave nga tastiera
-- Ngarkimi i matricave nga skedarë tekst
-- Mbledhja, zbritja dhe shumëzimi i matricave
-- Transpozimi i një matrice
-- Llogaritja e determinantit (për matrica katrore)
-- Shfaqja e matricave
-- Trajtimi i gabimeve (p.sh. dimensione të papërshtatshme)
+Program konsolle në C++ për operacione me matrica: fut ose ngarko matrica, mblidh, zbrit, shumëzo, transpozo dhe llogarit determinantin.
 
 ## Autorët
 
-| Emri | Pjesa e punës |
-|---|---|
-| Rea | Klasa `Matrix`, konstruktorët, getter/setter, `print` |
-| Dina | Mbledhja, zbritja, shumëzimi |
-| Anika | Transpozimi dhe determinanti |
-| Jona | Ngarkimi nga skedari, menyja dhe `main` |
+| Emri | Skedarët kryesorë | Detyra |
+|---|---|---|
+| Rea | `include/Matrix.h`, `src/Matrix.cpp` | Klasa `Matrix`, konstruktorët, getter/setter, shfaqja |
+| Dina | `src/operations.cpp` | Mbledhja, zbritja, shumëzimi |
+| Anika | `src/determinant.cpp` | Transpozimi dhe determinanti |
+| Jona | `src/fileio.cpp`, `src/main.cpp` | Ngarkimi nga skedari, menyja dhe hyrja nga tastiera |
+| Kushdo | `README.md`, `docs/` | Dokumentimi |
 
-## Kërkesat
+## Funksionalitetet
 
-- Një kompilues C++ që mbështet C++17 (p.sh. `g++`), ose një kompilues online si [onlinegdb.com](https://www.onlinegdb.com)
+- Fut matricat nga tastiera ose ngarkoje nga skedari `.txt`
+- Mbledhje (A + B) dhe zbritje (A - B)
+- Shumëzim (A * B)
+- Transpozim i A
+- Determinanti i A (vetëm për matrica katrore)
+- Shfaqje e matricave A dhe B
 
-## Si ta kompiloni dhe ekzekutoni
+## Struktura e projektit
 
-```bash
-g++ -std=c++17 -Wall -o matrica matrica.cpp
-./matrica
+```
+projekti-matrica-cpp/
+├── include/
+│   └── Matrix.h
+├── src/
+│   ├── Matrix.cpp
+│   ├── operations.cpp
+│   ├── determinant.cpp
+│   ├── fileio.cpp
+│   └── main.cpp
+├── docs/
+├── README.md
+└── .gitignore
 ```
 
-Në Windows, përdorni `matrica.exe` në vend të `./matrica`.
+## Format i skedarit të matricës
 
-## Formati i skedarëve të matricave
-
-Skedari tekst fillon me numrin e rreshtave dhe të kolonave, pastaj elementet rresht për rresht:
+Skedari `.txt` fillon me numrin e rreshtave dhe të kolonave, pastaj vijnë elementet rresht për rresht:
 
 ```
 2 3
@@ -44,16 +48,11 @@ Skedari tekst fillon me numrin e rreshtave dhe të kolonave, pastaj elementet rr
 4 5 6
 ```
 
-Ky skedar përfaqëson matricën 2×3.
+Ky shembull përfaqëson matricën 2×3.
 
-## Përdorimi i menusë
+## Si ta ndërtoni dhe ekzekutoni
 
-| Opsioni | Veprimi |
-|---|---|
-| 1 | Fut matricën A nga tastiera |
-| 2 | Fut matricën B nga tastiera |
-| 3 | Ngarko matricën A nga skedari |
-| 4 | Ngarko matricën B nga skedari |
-| 5 | Shuma A + B |
-| 6 | Zbritja A - B |
-| 7 |
+Kërkohet një kompilator C++ që mbështet C++17 (g++, clang++ ose MinGW).
+
+**Linux / macOS:**
+```bash
